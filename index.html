@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jasa Suntik Sosmed & APK Premium</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --bg: #020617;
+      --card: #020617;
+      --muted: #64748b;
+      --border: #1e293b;
+      --danger: #ef4444;
+      --success: #22c55e;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #0f172a 0, #020617 55%, #000 100%);
+      color: #e5e7eb;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: conic-gradient(from 180deg, #22c55e, #3b82f6, #a855f7, #22c55e);
+      padding: 2px;
+    }
+
+    .logo-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: inherit;
+      background: #020617;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #22c55e;
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .brand-text h1 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-text p {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .contact-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid #22c55e33;
+      background: #22c55e1a;
+      color: #bbf7d0;
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .contact-btn span.icon {
+      font-size: 16px;
+    }
+
+    .contact-btn:hover {
+      border-color: #22c55e99;
+      background: #22c55e33;
+      transform: translateY(-1px);
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 18px;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .contact-btn {
+        align-self: stretch;
+        justify-content: center;
+      }
+    }
+
+    .card {
+      background: linear-gradient(135deg, #020617dd, #020617f5);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 18px 18px 16px;
+      box-shadow: 0 18px 50px #000000aa;
+    }
+
+    .card + .card {
+      margin-top: 14px;
+    }
+
+    .hero-title {
+      font-size: 26px;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .hero-title span {
+      background: linear-gradient(135deg, #22c55e, #38bdf8);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .badge {
+      font-size: 11px;
+      padding: 5px 9px;
+      border-radius: 999px;
+      border: 1px solid #22c55e33;
+      color: #a5b4fc;
+      background: #0b11201a;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 5px #22c55e33;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .service-pill {
+      border-radius: 999px;
+      border: 1px solid #1f2937;
+      padding: 9px 11px;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: radial-gradient(circle at top left, #111827, #020617);
+    }
+
+    .service-pill-left {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .service-name {
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .service-meta {
+      font-size: 10px;
+      color: #9ca3af;
+    }
+
+    .service-pill-id {
+      font-size: 10px;
+      color: #a5b4fc;
+      background: #111827;
+      border-radius: 999px;
+      padding: 3px 7px;
+      border: 1px solid #1d4ed8;
+    }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #e5e7eb;
+    }
+
+    .section-title small {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .apk-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+    }
+
+    .apk-card {
+      border-radius: 12px;
+      border: 1px solid #1f2937;
+      padding: 10px 11px;
+      background: radial-gradient(circle at top left, #020617, #020617);
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .apk-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .apk-name {
+      font-weight: 600;
+    }
+
+    .apk-id {
+      font-size: 10px;
+      color: #f97316;
+      background: #111827;
+      padding: 3px 7px;
+      border-radius: 999px;
+      border: 1px solid #f97316aa;
+    }
+
+    .apk-meta {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .price-placeholder {
+      font-size: 11px;
+      color: #a5b4fc;
+    }
+
+    .calc-label {
+      font-size: 12px;
+      margin-bottom: 6px;
+      color: #e5e7eb;
+    }
+
+    .calc-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-bottom: 10px;
+    }
+
+    .calc-field-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    select,
+    input[type="number"],
+    input[type="text"] {
+      width: 100%;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid #1f2937;
+      background: #020617;
+      color: #e5e7eb;
+      font-size: 12px;
+      outline: none;
+      transition: 0.15s ease;
+    }
+
+    select:focus,
+    input[type="number"]:focus,
+    input[type="text"]:focus {
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 1px #1d4ed833;
+    }
+
+    .calc-output {
+      border-radius: 12px;
+      border: 1px solid #1f2937;
+      background: radial-gradient(circle at top, #0f172a, #020617);
+      padding: 10px 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .calc-output-main {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .calc-price {
+      font-size: 18px;
+      font-weight: 700;
+      color: #bfdbfe;
+    }
+
+    .calc-note {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .calc-valid {
+      font-size: 11px;
+      color: var(--success);
+    }
+
+    .calc-invalid {
+      font-size: 11px;
+      color: var(--danger);
+    }
+
+    .min-order-tag {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: #fed7aa;
+      background: radial-gradient(circle at top left, #7c2d12, #451a03);
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid #fdba74;
+      white-space: nowrap;
+    }
+
+    .cta-area {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .cta-btn-primary {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 999px;
+      border: none;
+      outline: none;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #022c22;
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: 0.15s ease;
+    }
+
+    .cta-btn-primary:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+    }
+
+    .cta-btn-primary:active {
+      transform: translateY(0);
+      filter: brightness(0.97);
+    }
+
+    .cta-btn-secondary {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px dashed #4b5563;
+      background: #020617;
+      color: #9ca3af;
+      font-size: 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .apk-buy-btn {
+      margin-top: 6px;
+      width: 100%;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid #22c55e55;
+      background: #022c22;
+      color: #bbf7d0;
+      font-size: 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: 0.15s ease;
+    }
+
+    .apk-buy-btn:hover {
+      border-color: #22c55eaa;
+      background: #16a34a;
+      color: #022c22;
+      transform: translateY(-1px);
+    }
+
+    .small-note {
+      font-size: 10px;
+      color: #6b7280;
+      text-align: center;
+      margin-top: 6px;
+    }
+
+    footer {
+      margin-top: 22px;
+      font-size: 10px;
+      color: #6b7280;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">
+        <div class="logo">
+          <div class="logo-inner">S</div>
+        </div>
+        <div class="brand-text">
+          <h1>AION</h1>
+          <p>Boost TikTok · Instagram · APK Premium</p>
+        </div>
+      </div>
+      <a class="contact-btn" href="https://wa.me/6285710922103" target="_blank" rel="noopener">
+        <span class="icon">💬</span>
+        <span>Chat Admin Sekarang</span>
+      </a>
+    </header>
+
+    <main>
+      <section>
+        <div class="card">
+          <div class="hero-badges">
+            <div class="badge">
+              <span class="badge-dot"></span>
+              Kalkulator Harga Otomatis 💰
+            </div>
+            <div class="badge">Real followers · Real views</div>
+            <div class="badge">Garansi masuk | Fast process</div>
+          </div>
+
+          <h2 class="hero-title">
+            Jualan <span>Suntik Sosmed</span> &
+            <span>APK Premium</span> lebih gampang.
+          </h2>
+          <p class="hero-subtitle">
+            Tinggal pilih layanan, masukin jumlah, harga langsung keluar realtime. Bisa kirim ke WhatsApp admin
+            dalam satu klik.
+          </p>
+
+          <div class="section-title" style="margin-top: 10px;">
+            <span>Layanan Favorit Sosmed</span>
+            <small>ID unik per layanan • Harga bisa diatur nanti</small>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-pill">
+              <div class="service-pill-left">
+                <span class="service-name">TT Likes Refill 30D</span>
+                <span class="service-meta">ID: <strong>TT-LIKE-REFIL-30D</strong> · Min 100 · Max 10.000.000 · ~12m 44s</span>
+              </div>
+              <span class="service-pill-id">ID Layanan: 23603</span>
+            </div>
+            <div class="service-pill">
+              <div class="service-pill-left">
+                <span class="service-name">TT Views Non Drop</span>
+                <span class="service-meta">ID: <strong>TT-VIEW-NONDROP</strong> · Min 10.000 · Max 2.147.483.647 · ~2m 16s</span>
+              </div>
+              <span class="service-pill-id">ID Layanan: 37664</span>
+            </div>
+            <div class="service-pill">
+              <div class="service-pill-left">
+                <span class="service-name">TT Followers Refill 365D</span>
+                <span class="service-meta">ID: <strong>TT-FOLL-REFIL-365D</strong> · Min 100 · Max 150.000 · ~29m 26s</span>
+              </div>
+              <span class="service-pill-id">ID Layanan: 6949</span>
+            </div>
+            <div class="service-pill">
+              <div class="service-pill-left">
+                <span class="service-name">IG Likes Refill 60D</span>
+                <span class="service-meta">ID: <strong>IG-LIKE-REFIL-60D</strong> · Min 100 · Max 1.000.000</span>
+              </div>
+              <span class="service-pill-id">ID Layanan: 32089</span>
+            </div>
+            <div class="service-pill">
+              <div class="service-pill-left">
+                <span class="service-name">Instagram Views</span>
+                <span class="service-meta">ID: <strong>IG-VIEW-01</strong> · Min 100 · Max 50.000.000 · ~6m 23s</span>
+              </div>
+              <span class="service-pill-id">ID Layanan: 5325</span>
+            </div>
+            <div class="service-pill">
+              <div class="service-pill-left">
+                <span class="service-name">IG Followers Refil 365D</span>
+                <span class="service-meta">ID: <strong>IG-FOLL-REFIL-365D</strong> · Min 100 · Max 500.000 · ~3j 48m 1d</span>
+              </div>
+              <span class="service-pill-id">ID Layanan: 17878</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">
+            <span>Kalkulator Harga Otomatis 💰</span>
+            <small>Real-time • Dengan validasi minimal order</small>
+          </div>
+
+          <div class="calc-field">
+            <label for="service" class="calc-label">Pilih Layanan</label>
+            <select id="service">
+              <option value="" data-price="0" data-min="0" data-code="">Pilih layanan dulu</option>
+              <option value="TikTok Likes Refill 30D" data-price="0" data-per1000="11433" data-min="100" data-code="TT-LIKE-REFIL-30D" data-id="23603">
+                TikTok Likes Refill 30D (ID: 23603) · Rp 11.433 / 1000 likes
+              </option>
+              <option value="TikTok Views Non Drop No Refill" data-price="0" data-per1000="297" data-min="10000" data-code="TT-VIEW-NONDROP" data-id="37664">
+                TikTok Views Non Drop No Refill (ID: 37664) · Rp 297 / 1000 views
+              </option>
+              <option value="TikTok Followers Refill 365D" data-price="0" data-per1000="43893" data-min="100" data-code="TT-FOLL-REFIL-365D" data-id="6949">
+                TikTok Followers Refill 365D (ID: 6949) · Rp 43.893 / 1000 followers
+              </option>
+              <option value="Instagram Likes Refill 60D" data-price="0" data-per1000="301" data-min="100" data-code="IG-LIKE-REFIL-60D" data-id="32089">
+                Instagram Likes Refill 60D (ID: 32089) · Rp 301 / 1000 likes
+              </option>
+              <option value="Instagram Views" data-price="0" data-per1000="976" data-min="100" data-code="IG-VIEW-01" data-id="5325">
+                Instagram Views (ID: 5325) · Rp 976 / 1000 views
+              </option>
+              <option value="Instagram Followers Refil 365D" data-price="0" data-per1000="57000" data-min="100" data-code="IG-FOLL-REFIL-365D" data-id="17878">
+                Instagram Followers Refil 365D (ID: 17878) · Rp 57.000 / 1000 followers
+              </option>
+            </select>
+          </div>
+
+          <div class="calc-field">
+            <div class="calc-field-row">
+              <div style="flex: 1;">
+                <label for="quantity" class="calc-label">Jumlah followers / unit</label>
+                <input id="quantity" type="number" min="0" placeholder="Contoh: 160" />
+              </div>
+              <div class="min-order-tag" id="minOrderTag">Min order: -</div>
+            </div>
+          </div>
+
+          <div class="calc-field">
+            <label class="calc-label">ID Layanan & Kode</label>
+            <div class="calc-field-row">
+              <input id="serviceId" type="text" readonly placeholder="ID Layanan akan muncul otomatis" />
+              <input id="serviceCode" type="text" readonly placeholder="Kode internal" />
+            </div>
+          </div>
+
+          <div class="calc-output">
+            <div class="calc-output-main">
+              <span class="calc-price" id="totalPrice">Rp 0</span>
+              <span class="calc-note" id="calcNote">Pilih layanan & masukkan jumlah untuk melihat harga.</span>
+              <span id="validationMessage" class="calc-invalid" style="display:none"></span>
+            </div>
+            <span class="min-order-tag" id="perUnitInfo">Rp 0 / unit</span>
+          </div>
+
+          <div class="cta-area">
+            <button class="cta-btn-primary" id="btnOrder">
+              🚀 Checkout via WhatsApp
+            </button>
+            <button class="cta-btn-secondary" id="btnCopy">
+              📋 Copy detail pesanan
+            </button>
+            <p class="small-note">Data harga hanya contoh. Kamu bisa ubah harga per 1 followers/unit di kode sesuai kebutuhan.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <div class="section-title">
+            <span>APK Premium</span>
+            <small>Full access • Garansi login</small>
+          </div>
+
+          <div class="section-title" style="margin-top:4px;margin-bottom:6px;">
+            <span style="font-size:12px;">Canva</span>
+          </div>
+          <div class="apk-list" style="margin-bottom:12px;">
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">Canva Pro Anggota [1 Bulan]</span>
+                <span class="apk-id">ID: 3002</span>
+              </div>
+              <span class="apk-meta">Canva Pro paket anggota 1 bulan, Garansi 1 bulan.</span>
+              <span class="price-placeholder">Harga: Rp 2.360 / slot</span>
+              <button class="apk-buy-btn" data-name="Canva Pro Anggota [1 Bulan]" data-id="3002" data-price="2360">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">Canva Pro Anggota [2 Bulan]</span>
+                <span class="apk-id">ID: 3006</span>
+              </div>
+              <span class="apk-meta">Canva Pro paket anggota 2 bulan, Garansi 2 bulan.</span>
+              <span class="price-placeholder">Harga: Rp 4.360 / slot</span>
+              <button class="apk-buy-btn" data-name="Canva Pro Anggota [2 Bulan]" data-id="3006" data-price="4360">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">Canva Pro Desainer [1 Bulan]</span>
+                <span class="apk-id">ID: 3007</span>
+              </div>
+              <span class="apk-meta">Canva Pro paket desainer 1 bulan, Garansi 1 bulan.</span>
+              <span class="price-placeholder">Harga: Rp 3.670 / slot</span>
+              <button class="apk-buy-btn" data-name="Canva Pro Desainer [1 Bulan]" data-id="3007" data-price="3670">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">Canva Education [1 Tahun]</span>
+                <span class="apk-id">ID: 3008</span>
+              </div>
+              <span class="apk-meta">Canva Education 1 tahun, Garansi 6 bulan.</span>
+              <span class="price-placeholder">Harga: Rp 16.530 / slot</span>
+              <button class="apk-buy-btn" data-name="Canva Education [1 Tahun]" data-id="3008" data-price="16530">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+          </div>
+
+          <div class="section-title" style="margin-top:0;margin-bottom:6px;">
+            <span style="font-size:12px;">Netflix</span>
+          </div>
+          <div class="apk-list" style="margin-bottom:12px;">
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">Netflix Sharing 1 Bulan</span>
+                <span class="apk-id">ID: 3003</span>
+              </div>
+              <span class="apk-meta">Akun Netflix Sharing 1 bulan, Garansi 15 hari.</span>
+              <span class="price-placeholder">Harga: Rp 19.500 / slot</span>
+              <button class="apk-buy-btn" data-name="Netflix Sharing 1 Bulan" data-id="3003" data-price="19500">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">Netflix Private 30 Hari</span>
+                <span class="apk-id">ID: 3004</span>
+              </div>
+              <span class="apk-meta">Akun Netflix Private 30 hari, Garansi 15 hari.</span>
+              <span class="price-placeholder">Harga: Rp 36.860 / slot</span>
+              <button class="apk-buy-btn" data-name="Netflix Private 30 Hari" data-id="3004" data-price="36860">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+          </div>
+
+          <div class="section-title" style="margin-top:0;margin-bottom:6px;">
+            <span style="font-size:12px;">CapCut</span>
+          </div>
+          <div class="apk-list">
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">CapCut Pro 1 Bulan</span>
+                <span class="apk-id">ID: 3005</span>
+              </div>
+              <span class="apk-meta">CapCut Pro 1 Bulan, Garansi 4 hari.</span>
+              <span class="price-placeholder">Harga: Rp 20.300 / slot</span>
+              <button class="apk-buy-btn" data-name="CapCut Pro 1 Bulan" data-id="3005" data-price="20300">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">CapCut Pro Private 1 Bulan</span>
+                <span class="apk-id">ID: 3016</span>
+              </div>
+              <span class="apk-meta">CapCut Pro private 1 bulan.</span>
+              <span class="price-placeholder">Harga: Rp 17.000 / slot</span>
+              <button class="apk-buy-btn" data-name="CapCut Pro Private 1 Bulan" data-id="3016" data-price="17000">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">CapCut Pro Sharing 1 Bulan</span>
+                <span class="apk-id">ID: 3017</span>
+              </div>
+              <span class="apk-meta">CapCut Pro sharing 1 bulan.</span>
+              <span class="price-placeholder">Harga: Rp 8.000 / slot</span>
+              <button class="apk-buy-btn" data-name="CapCut Pro Sharing 1 Bulan" data-id="3017" data-price="8000">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+          </div>
+
+          <div class="section-title" style="margin-top:0;margin-bottom:6px;">
+            <span style="font-size:12px;">YouTube Premium</span>
+          </div>
+          <div class="apk-list">
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">YouTube Premium Invite [1 Bulan]</span>
+                <span class="apk-id">ID: 3010</span>
+              </div>
+              <span class="apk-meta">Invite 1 bulan. Cukup kirim email untuk diproses.</span>
+              <span class="price-placeholder">Harga: Rp 5.000 / slot</span>
+              <button class="apk-buy-btn" data-name="YouTube Premium Invite [1 Bulan]" data-id="3010" data-price="5000">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">YouTube Premium Mix-Plan [3 Bulan]</span>
+                <span class="apk-id">ID: 3011</span>
+              </div>
+              <span class="apk-meta">Mix-Plan 3 bulan. Email buyer wajib fresh.</span>
+              <span class="price-placeholder">Harga: Rp 17.000 / slot</span>
+              <button class="apk-buy-btn" data-name="YouTube Premium Mix-Plan [3 Bulan]" data-id="3011" data-price="17000">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">YouTube Premium Jaspay Famhhead [1 Bulan]</span>
+                <span class="apk-id">ID: 3012</span>
+              </div>
+              <span class="apk-meta">1 bulan. Bisa invite 5 orang lagi, cocok buat yang jualan.</span>
+              <span class="price-placeholder">Harga: Rp 9.000 / slot</span>
+              <button class="apk-buy-btn" data-name="YouTube Premium Jaspay Famhhead [1 Bulan]" data-id="3012" data-price="9000">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+          </div>
+          <div class="section-title" style="margin-top:0;margin-bottom:6px;">
+            <span style="font-size:12px;">AI ChatGPT Pro</span>
+          </div>
+          <div class="apk-list">
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">AI ChatGPT Pro Sharing 5u [1 Bulan]</span>
+                <span class="apk-id">ID: 3013</span>
+              </div>
+              <span class="apk-meta">Sharing 5u selama 1 bulan. Akun seller.</span>
+              <span class="price-placeholder">Harga: Rp 17.000 / slot</span>
+              <button class="apk-buy-btn" data-name="AI ChatGPT Pro Sharing 5u [1 Bulan]" data-id="3013" data-price="17000">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">AI ChatGPT Pro Private [1 Bulan] Garansi 3 Hari</span>
+                <span class="apk-id">ID: 3014</span>
+              </div>
+              <span class="apk-meta">Private 1 bulan dengan garansi 3 hari.</span>
+              <span class="price-placeholder">Harga: Rp 27.000 / slot</span>
+              <button class="apk-buy-btn" data-name="AI ChatGPT Pro Private [1 Bulan] Garansi 3 Hari" data-id="3014" data-price="27000">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+            <div class="apk-card">
+              <div class="apk-header">
+                <span class="apk-name">AI ChatGPT Pro Private [1 Bulan] Full Garansi</span>
+                <span class="apk-id">ID: 3015</span>
+              </div>
+              <span class="apk-meta">Private 1 bulan dengan full garansi.</span>
+              <span class="price-placeholder">Harga: Rp 37.000 / slot</span>
+              <button class="apk-buy-btn" data-name="AI ChatGPT Pro Private [1 Bulan] Full Garansi" data-id="3015" data-price="37000">
+                🛒 Beli Paket Ini
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="card">
+          <div class="section-title">
+            <span>Catatan Penting</span>
+          </div>
+          <ul style="font-size:11px;color:#9ca3af;display:flex;flex-direction:column;gap:4px;padding-left:18px;">
+            <li>Minimal order berbeda tiap layanan. Sistem sudah cek otomatis.</li>
+            <li>Untuk hitungan contoh: TikTok Followers 160 × Rp 29 = <strong>Rp 4.640</strong>.</li>
+            <li>Setelah cocok, klik "Checkout via WhatsApp" untuk kirim format order ke admin.</li>
+            <li>ID layanan wajib dicantumkan saat order supaya admin tidak salah input.</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      &copy; <span id="year"></span> Panel Suntik Sosmed & APK Premium. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    const serviceSelect = document.getElementById('service');
+    const quantityInput = document.getElementById('quantity');
+    const totalPriceEl = document.getElementById('totalPrice');
+    const calcNoteEl = document.getElementById('calcNote');
+    const validationMessageEl = document.getElementById('validationMessage');
+    const minOrderTagEl = document.getElementById('minOrderTag');
+    const perUnitInfoEl = document.getElementById('perUnitInfo');
+    const serviceIdEl = document.getElementById('serviceId');
+    const serviceCodeEl = document.getElementById('serviceCode');
+    const btnOrder = document.getElementById('btnOrder');
+    const btnCopy = document.getElementById('btnCopy');
+    const apkBuyButtons = document.querySelectorAll('.apk-buy-btn');
+
+    const waNumber = '6285710922103'; // GANTI ke nomor admin kamu
+
+    function formatRupiah(angka) {
+      const number = Number(angka) || 0;
+      return 'Rp ' + number.toLocaleString('id-ID');
+    }
+
+    function calculate() {
+      const selectedOption = serviceSelect.options[serviceSelect.selectedIndex];
+      const pricePerUnit = Number(selectedOption.getAttribute('data-price')) || 0;
+      const pricePer1000 = Number(selectedOption.getAttribute('data-per1000')) || 0;
+      const minOrder = Number(selectedOption.getAttribute('data-min')) || 0;
+      const serviceCode = selectedOption.getAttribute('data-code') || '';
+      const serviceId = selectedOption.getAttribute('data-id') || '';
+      const serviceName = serviceSelect.value;
+      const qty = Number(quantityInput.value) || 0;
+
+      serviceIdEl.value = serviceId ? serviceId : '';
+      serviceCodeEl.value = serviceCode ? serviceCode : '';
+
+      if (!serviceName) {
+        totalPriceEl.textContent = 'Rp 0';
+        calcNoteEl.textContent = 'Pilih layanan & masukkan jumlah untuk melihat harga.';
+        validationMessageEl.style.display = 'none';
+        minOrderTagEl.textContent = 'Min: -';
+        perUnitInfoEl.textContent = 'Rp 0 / unit';
+        return;
+      }
+
+      minOrderTagEl.textContent = minOrder ? `Min: ${minOrder}` : 'Min: -';
+
+      if (pricePer1000) {
+        perUnitInfoEl.textContent = `${formatRupiah(pricePer1000)} / 1000 views`;
+      } else if (pricePerUnit) {
+        perUnitInfoEl.textContent = `${formatRupiah(pricePerUnit)} / unit`;
+      } else {
+        perUnitInfoEl.textContent = 'Rp 0 / unit';
+      }
+
+      if (!qty) {
+        totalPriceEl.textContent = 'Rp 0';
+        calcNoteEl.textContent = 'Masukkan jumlah yang ingin dipesan.';
+        validationMessageEl.style.display = 'none';
+        return;
+      }
+
+      let total;
+      if (pricePer1000) {
+        total = Math.round((qty * pricePer1000) / 1000);
+      } else {
+        total = qty * pricePerUnit;
+      }
+      totalPriceEl.textContent = formatRupiah(total);
+
+      if (qty < minOrder) {
+        validationMessageEl.textContent = `Minimal order untuk ${serviceName} adalah ${minOrder}.`;
+        validationMessageEl.className = 'calc-invalid';
+        validationMessageEl.style.display = 'block';
+      } else {
+        validationMessageEl.textContent = 'Order sudah memenuhi minimal. Silakan lanjut checkout.';
+        validationMessageEl.className = 'calc-valid';
+        validationMessageEl.style.display = 'block';
+      }
+
+      if (pricePer1000) {
+        calcNoteEl.textContent = `Perhitungan: ${qty} views × ${formatRupiah(pricePer1000)} / 1000 = ${formatRupiah(total)}`;
+      } else {
+        calcNoteEl.textContent = `Perhitungan: ${qty} × ${formatRupiah(pricePerUnit)} = ${formatRupiah(total)}`;
+      }
+    }
+
+    serviceSelect.addEventListener('change', calculate);
+    quantityInput.addEventListener('input', calculate);
+
+    btnOrder.addEventListener('click', function () {
+      const selectedOption = serviceSelect.options[serviceSelect.selectedIndex];
+      const serviceName = serviceSelect.value;
+      const serviceId = selectedOption.getAttribute('data-id') || '';
+      const serviceCode = selectedOption.getAttribute('data-code') || '';
+      const pricePerUnit = Number(selectedOption.getAttribute('data-price')) || 0;
+      const pricePer1000 = Number(selectedOption.getAttribute('data-per1000')) || 0;
+      const minOrder = Number(selectedOption.getAttribute('data-min')) || 0;
+      const qty = Number(quantityInput.value) || 0;
+
+      if (!serviceName || !qty) {
+        alert('Pilih layanan dan isi jumlah terlebih dahulu.');
+        return;
+      }
+
+      let total;
+      if (pricePer1000) {
+        total = Math.round((qty * pricePer1000) / 1000);
+      } else {
+        total = qty * pricePerUnit;
+      }
+      const text = `Halo admin, saya mau order:\n\n` +
+        `Layanan: ${serviceName}\n` +
+        `ID Layanan: ${serviceId}\n` +
+        `Kode: ${serviceCode}\n` +
+        `Jumlah: ${qty}\n` +
+        (pricePer1000 ? `Harga per 1000: ${formatRupiah(pricePer1000)}\n` : '') +
+        `Min Order: ${minOrder}\n` +
+        `Total: ${formatRupiah(total)}\n\n` +
+        `Mohon diproses ya 🙏`;
+
+      const encoded = encodeURIComponent(text);
+      const url = `https://wa.me/${waNumber}?text=${encoded}`;
+      window.open(url, '_blank');
+    });
+
+    btnCopy.addEventListener('click', function () {
+      const selectedOption = serviceSelect.options[serviceSelect.selectedIndex];
+      const serviceName = serviceSelect.value;
+      const serviceId = selectedOption.getAttribute('data-id') || '';
+      const serviceCode = selectedOption.getAttribute('data-code') || '';
+      const pricePerUnit = Number(selectedOption.getAttribute('data-price')) || 0;
+      const pricePer1000 = Number(selectedOption.getAttribute('data-per1000')) || 0;
+      const minOrder = Number(selectedOption.getAttribute('data-min')) || 0;
+      const qty = Number(quantityInput.value) || 0;
+      let total;
+      if (pricePer1000) {
+        total = Math.round((qty * pricePer1000) / 1000);
+      } else {
+        total = qty * pricePerUnit;
+      }
+
+      const text = `FORMAT ORDER:\n` +
+        `Layanan: ${serviceName || '-'}\n` +
+        `ID Layanan: ${serviceId || '-'}\n` +
+        `Kode: ${serviceCode || '-'}\n` +
+        `Jumlah: ${qty || '-'}\n` +
+        (pricePer1000 ? `Harga per 1000: ${formatRupiah(pricePer1000)}\n` : '') +
+        `Min Order: ${minOrder || '-'}\n` +
+        `Total: ${formatRupiah(total)}\n`;
+
+      navigator.clipboard.writeText(text).then(function () {
+        alert('Detail pesanan berhasil dicopy.');
+      }, function () {
+        alert('Gagal copy. Silakan copy manual.');
+      });
+    });
+
+    apkBuyButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const name = btn.getAttribute('data-name') || '';
+        const id = btn.getAttribute('data-id') || '';
+        const price = Number(btn.getAttribute('data-price')) || 0;
+
+        const text = `Halo admin, saya mau order APK Premium:\n\n` +
+          `Paket: ${name}\n` +
+          `ID Paket: ${id}\n` +
+          `Harga: ${formatRupiah(price)}\n` +
+          `Jumlah slot: 1 (bisa disesuaikan)\n\n` +
+          `Mohon diproses ya 🙏`;
+
+        const encoded = encodeURIComponent(text);
+        const url = `https://wa.me/${waNumber}?text=${encoded}`;
+        window.open(url, '_blank');
+      });
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
