@@ -35,6 +35,18 @@
       max-width: 1120px;
       margin: 0 auto;
       padding: 24px 16px 40px;
+      position: relative;
+    }
+
+    .page::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(#1e293b 1px, transparent 1px);
+      background-size: 38px 38px;
+      opacity: 0.25;
+      mask-image: radial-gradient(circle at top, #000 20%, transparent 70%);
+      pointer-events: none;
     }
 
     header {
@@ -43,6 +55,12 @@
       align-items: center;
       margin-bottom: 24px;
       gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .page > * {
+      position: relative;
+      z-index: 1;
     }
 
     .brand {
@@ -126,6 +144,18 @@
       border-radius: 999px;
       background: #22c55e;
       box-shadow: 0 0 8px #22c55e;
+      animation: online 1.8s ease infinite;
+    }
+
+    @keyframes online {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 6px #22c55e;
+      }
+      50% {
+        transform: scale(1.2);
+        box-shadow: 0 0 12px #22c55e;
+      }
     }
 
     main {
@@ -144,6 +174,10 @@
         align-items: flex-start;
       }
 
+      .status-pill {
+        order: 3;
+      }
+
       .contact-btn {
         align-self: stretch;
         justify-content: center;
@@ -158,6 +192,7 @@
       box-shadow: 0 18px 50px #000000aa;
       position: relative;
       overflow: hidden;
+      backdrop-filter: blur(8px);
     }
 
     .card + .card {
@@ -178,6 +213,19 @@
       opacity: 1;
     }
 
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      border: 1px solid transparent;
+      background: linear-gradient(135deg, #22c55e33, transparent 60%) border-box;
+      mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+      mask-composite: exclude;
+      pointer-events: none;
+      opacity: 0.6;
+    }
+
     .hero-title {
       font-size: 26px;
       line-height: 1.25;
@@ -194,6 +242,33 @@
       font-size: 13px;
       color: var(--muted);
       margin-bottom: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .hero-action-btn {
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid #1f2937;
+      background: #0b1120;
+      color: #e2e8f0;
+      font-size: 11px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: 0.2s ease;
+    }
+
+    .hero-action-btn:hover {
+      border-color: #38bdf8;
+      color: #bae6fd;
+      transform: translateY(-1px);
     }
 
     .hero-stats {
@@ -602,6 +677,11 @@
       font-size: 18px;
     }
 
+    .highlight-card strong {
+      font-size: 12px;
+      color: #f8fafc;
+    }
+
     .pulse {
       animation: pulse 1.8s ease infinite;
     }
@@ -674,6 +754,12 @@
             Tinggal pilih layanan, masukin jumlah, harga langsung keluar realtime. Bisa kirim ke WhatsApp admin
             dalam satu klik.
           </p>
+
+          <div class="hero-actions">
+            <a class="hero-action-btn" href="#calculator">⚙️ Cek kalkulator harga</a>
+            <a class="hero-action-btn" href="#apk-premium">🎬 Lihat paket APK</a>
+            <a class="hero-action-btn" href="https://wa.me/6285710922103" target="_blank" rel="noopener">💬 Konsultasi cepat</a>
+          </div>
 
           <div class="hero-stats">
             <div class="hero-stat">
@@ -784,7 +870,7 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card" id="calculator">
           <div class="section-title">
             <span>Kalkulator Harga Otomatis 💰</span>
             <small>Real-time • Dengan validasi minimal order</small>
@@ -855,7 +941,7 @@
       </section>
 
       <aside>
-        <div class="card">
+        <div class="card" id="apk-premium">
           <div class="section-title">
             <span>APK Premium</span>
             <small>Full access • Garansi login</small>
