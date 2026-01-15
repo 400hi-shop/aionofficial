@@ -14,6 +14,7 @@
       --border: #1e293b;
       --danger: #ef4444;
       --success: #22c55e;
+      --warning: #facc15;
       --radius: 14px;
     }
 
@@ -107,6 +108,26 @@
       transform: translateY(-1px);
     }
 
+    .status-pill {
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid #22c55e55;
+      background: #022c22;
+      color: #86efac;
+      font-size: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 8px #22c55e;
+    }
+
     main {
       display: grid;
       grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
@@ -135,10 +156,26 @@
       border: 1px solid var(--border);
       padding: 18px 18px 16px;
       box-shadow: 0 18px 50px #000000aa;
+      position: relative;
+      overflow: hidden;
     }
 
     .card + .card {
       margin-top: 14px;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, #1d4ed833, transparent 45%);
+      opacity: 0;
+      transition: 0.2s ease;
+      pointer-events: none;
+    }
+
+    .card:hover::before {
+      opacity: 1;
     }
 
     .hero-title {
@@ -157,6 +194,47 @@
       font-size: 13px;
       color: var(--muted);
       margin-bottom: 16px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .hero-stat {
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid #1f2937;
+      background: linear-gradient(120deg, #0f172a, #020617);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-stat::after {
+      content: "";
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      border-radius: 999px;
+      background: radial-gradient(circle, #22c55e33, transparent 70%);
+      top: -80px;
+      right: -80px;
+    }
+
+    .hero-stat h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #dbeafe;
+    }
+
+    .hero-stat span {
+      font-size: 11px;
+      color: #94a3b8;
     }
 
     .hero-badges {
@@ -203,6 +281,13 @@
       justify-content: space-between;
       gap: 8px;
       background: radial-gradient(circle at top left, #111827, #020617);
+      transition: 0.2s ease;
+    }
+
+    .service-pill:hover {
+      border-color: #3b82f6aa;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px #0f172a;
     }
 
     .service-pill-left {
@@ -244,6 +329,45 @@
       font-size: 11px;
       color: var(--muted);
       font-weight: 400;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .step-card {
+      border-radius: 12px;
+      border: 1px solid #1f2937;
+      padding: 10px 12px;
+      background: linear-gradient(120deg, #0b1120, #020617);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 11px;
+    }
+
+    .step-card strong {
+      font-size: 12px;
+      color: #f8fafc;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .trust-pill {
+      border-radius: 999px;
+      border: 1px solid #1f2937;
+      padding: 6px 10px;
+      font-size: 10px;
+      background: #0b1120;
+      color: #cbd5f5;
     }
 
     .apk-list {
@@ -456,6 +580,43 @@
       transform: translateY(-1px);
     }
 
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .highlight-card {
+      border-radius: 12px;
+      border: 1px solid #1f2937;
+      padding: 10px;
+      background: linear-gradient(135deg, #0b1120, #020617);
+      font-size: 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .highlight-card span {
+      font-size: 18px;
+    }
+
+    .pulse {
+      animation: pulse 1.8s ease infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 #22c55e55;
+      }
+      50% {
+        transform: scale(1.01);
+        box-shadow: 0 0 0 10px transparent;
+      }
+    }
+
     .small-note {
       font-size: 10px;
       color: #6b7280;
@@ -483,6 +644,10 @@
           <p>Boost TikTok · Instagram · APK Premium</p>
         </div>
       </div>
+      <span class="status-pill">
+        <span class="status-dot"></span>
+        Support Online 09.00-23.00 WIB
+      </span>
       <a class="contact-btn" href="https://wa.me/6285710922103" target="_blank" rel="noopener">
         <span class="icon">💬</span>
         <span>Chat Admin Sekarang</span>
@@ -509,6 +674,39 @@
             Tinggal pilih layanan, masukin jumlah, harga langsung keluar realtime. Bisa kirim ke WhatsApp admin
             dalam satu klik.
           </p>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <h3>15.000+</h3>
+              <span>Orderan diproses per bulan</span>
+            </div>
+            <div class="hero-stat">
+              <h3>3 Menit</h3>
+              <span>Rata-rata respon admin</span>
+            </div>
+            <div class="hero-stat">
+              <h3>99%+</h3>
+              <span>Order sukses tanpa kendala</span>
+            </div>
+          </div>
+
+          <div class="highlight-grid">
+            <div class="highlight-card">
+              <span>⚡</span>
+              <strong>Auto price kalkulator</strong>
+              <span>Hitung cepat tanpa rumus manual.</span>
+            </div>
+            <div class="highlight-card">
+              <span>🛡️</span>
+              <strong>Garansi refill</strong>
+              <span>Proteksi drop sesuai paket.</span>
+            </div>
+            <div class="highlight-card">
+              <span>📦</span>
+              <strong>Format order rapi</strong>
+              <span>Copy & kirim langsung ke admin.</span>
+            </div>
+          </div>
 
           <div class="section-title" style="margin-top: 10px;">
             <span>Layanan Favorit Sosmed</span>
@@ -558,6 +756,31 @@
               </div>
               <span class="service-pill-id">ID Layanan: 17878</span>
             </div>
+          </div>
+
+          <div class="section-title" style="margin-top: 14px;">
+            <span>Langkah Order Super Cepat</span>
+            <small>3 langkah langsung jalan</small>
+          </div>
+          <div class="steps-grid">
+            <div class="step-card">
+              <strong>1. Pilih layanan</strong>
+              <span>Cari sesuai kebutuhan sosial media kamu.</span>
+            </div>
+            <div class="step-card">
+              <strong>2. Masukkan jumlah</strong>
+              <span>Kalkulator otomatis hitung harga.</span>
+            </div>
+            <div class="step-card">
+              <strong>3. Checkout WA</strong>
+              <span>Kirim format order ke admin.</span>
+            </div>
+          </div>
+
+          <div class="trust-row">
+            <span class="trust-pill">✅ Real-time price update</span>
+            <span class="trust-pill">🔒 Privasi order terjaga</span>
+            <span class="trust-pill">💳 Bisa request custom harga</span>
           </div>
         </div>
 
@@ -620,7 +843,7 @@
           </div>
 
           <div class="cta-area">
-            <button class="cta-btn-primary" id="btnOrder">
+            <button class="cta-btn-primary pulse" id="btnOrder">
               🚀 Checkout via WhatsApp
             </button>
             <button class="cta-btn-secondary" id="btnCopy">
